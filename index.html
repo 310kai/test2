@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RESET LAB｜気合い0で変わる体</title>
+  <meta name="description" content="RESET LAB ― あの頃の体にリセット。最初の一歩は気合いではなく仕組み。ストーリーは横スワイプで読めます。">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 固定＆背景ぼかしヘッダー -->
+  <header class="topbar" role="banner">
+    <a class="brand" href="#home">RESET LAB</a>
+    <nav class="topnav" aria-label="グローバルナビ">
+      <a href="#about">自己紹介</a>
+      <a href="#story">ストーリー</a>
+      <a href="#qa">Q&amp;A</a>
+      <a href="#contact" class="btn-line btn-small">LINE登録</a>
+    </nav>
+  </header>
+
+  <!-- ヒーロー（中央寄せ） -->
+  <section id="home" class="section hero hero-alt" aria-label="ヒーロー">
+    <div class="container hero__grid hero-centered">
+      <div class="hero-text">
+        <h1 class="brand-title">RESET LAB</h1>
+        <p class="brand-sub">あの頃の体にリセット</p>
+
+        <div class="hero__visual">
+          <img src="images/hero-photo.png" alt="RESET LABのイメージ写真">
+        </div>
+
+        <div class="hero-message">
+          <h2>気合い0で変わる体</h2>
+          <p>最初の一歩は気合いではなく仕組み。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 自己紹介（画像左 / 角丸パネル） -->
+  <section id="about" class="section about about-alt" aria-label="自己紹介">
+    <div class="container about__grid">
+      <div class="portrait">
+        <img src="images/kai.png" alt="Kaiの写真">
+      </div>
+
+      <div class="about-text">
+        <h2 class="about-heading">ABOUT ME</h2>
+        <div class="about-panel">
+          <div class="about-panel__inner">
+            <p>
+              こんにちは、Kaiです！<br>
+              埼玉を拠点に活動している24歳の社会人です。<br>
+              僕はこれまで、体型の悩みや「続けられない自分」にずっと苦しんできました。何度もジムやダイエットに挑戦しては挫折し、気合いと根性だけでは変われないことを痛感しました。
+            </p>
+            <p>
+              そんな中で出会ったのが「習慣化の仕組み」です。小さな工夫を積み重ねることで、無理なく体を変えることに成功し、気持ちや自信まで前向きに変わっていきました。だからこそ今は、「もう一度変わりたい」と願う人の背中を押したい。
+            </p>
+            <p>
+              僕と同じように挫折を経験した人が、再挑戦できるきっかけを届けたいと思っています。ここは、気合いゼロでも未来を変えられる場所です。一緒に、小さな習慣から新しい自分をつくっていきましょう！
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ストーリー（カードUI・横スワイプ） -->
+  <section id="story" class="section story-v2" aria-label="Kaiのストーリー">
+    <div class="container">
+      <header class="story-head">
+        <h2>僕のストーリー</h2>
+      </header>
+    </div>
+
+    <!-- 水平カルーセル -->
+    <div id="storyCarousel" class="story-carousel-v2" tabindex="0" aria-roledescription="carousel">
+      <!-- 1 -->
+      <article class="story-card" data-title="日常・現実の世界" data-idx="1">
+        <div class="card-inner">
+          <div class="card-count" aria-live="polite">1 / 6</div>
+          <div class="card-grid">
+            <div class="card-text">
+              <h3 class="card-title">日常・現実の世界</h3>
+              <div class="card-scroll">
+                <p>
+朝、アラームが鳴ってもなかなか起きられない。
+鏡の前に立つと、学生の頃より増えた体重と、
+疲れた顔が映っている。
+「自分、太ったな…」
+そう思いながらも、仕事に追われて何も変えられない毎日。
+夜はついコンビニの揚げ物やお菓子に手が伸びる。
+「明日から頑張ろう」と思っても、同じ日々の繰り返し…。
+                </p>
+              </div>
+            </div>
+            <div class="card-media"><img src="images/story-1.png" alt="日常を表すイメージ"></div>
+          </div>
+          <button class="edge-arrow prev" aria-label="前へ">◀</button>
+          <button class="edge-arrow next" aria-label="次へ">▶</button>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="story-card" data-title="決意" data-idx="2">
+        <div class="card-inner">
+          <div class="card-count">2 / 6</div>
+          <div class="card-grid">
+            <div class="card-text">
+              <h3 class="card-title">決意</h3>
+              <div class="card-scroll">
+                <p>
+ある日、年末に地元へ帰省したとき。
+同窓会で、かつて好きだった人と久しぶりに再会した。
+緊張しながら話しかけたその瞬間、何気ない一言が飛んできた。
+「かい、ちょっと太った？」
+その言葉に笑ってごまかしたけれど、
+心の奥では針で刺されたように痛かった。
+あの頃より自信を失っている自分が悔しくて、情けなくて…。
+「もう一度、自分を変えたい。」
+そう心から決意した瞬間だった。
+                </p>
+              </div>
+            </div>
+            <div class="card-media"><img src="images/story-2.png" alt="決意を表すイメージ"></div>
+          </div>
+          <button class="edge-arrow prev" aria-label="前へ">◀</button>
+          <button class="edge-arrow next" aria-label="次へ">▶</button>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="story-card" data-title="失敗の連続" data-idx="3">
+        <div class="card-inner">
+          <div class="card-count">3 / 6</div>
+          <div class="card-grid">
+            <div class="card-text">
+              <h3 class="card-title">失敗の連続</h3>
+              <div class="card-scroll">
+                <p>
+でも、最初は何をやっても続かない。
+ジムに行っても三日坊主、プロテインを買っても積んだまま。
+気合と根性で頑張ろうとしても、夜にはつい揚げ物や
+お菓子に手が伸びる。
+「またできなかった…」と自己嫌悪に陥るばかりで、
+痩せることすらできなかった。
+                </p>
+              </div>
+            </div>
+            <div class="card-media"><img src="images/story-3.png" alt="失敗のイメージ"></div>
+          </div>
+          <button class="edge-arrow prev" aria-label="前へ">◀</button>
+          <button class="edge-arrow next" aria-label="次へ">▶</button>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="story-card" data-title="出会い" data-idx="4">
+        <div class="card-inner">
+          <div class="card-count">4 / 6</div>
+          <div class="card-grid">
+            <div class="card-text">
+              <h3 class="card-title">出会い</h3>
+              <div class="card-scroll">
+                <p>
+そんな時、職場の同僚に言われた一言。
+「俺も昔太ってたけど、
+習慣を変えたら少しずつ痩せていったよ」
+話を聞いてみると、そこにあったのは意志や根性じゃなく、
+無理なく続けられる仕組みづくり だった。
+その瞬間、気づいたんです。
+「意志じゃなくて、仕組みで変わること。
+無理なく習慣を作ることこそが、本当に大切なんだ」と。
+                </p>
+              </div>
+            </div>
+            <div class="card-media"><img src="images/story-4.png" alt="出会いのイメージ"></div>
+          </div>
+          <button class="edge-arrow prev" aria-label="前へ">◀</button>
+          <button class="edge-arrow next" aria-label="次へ">▶</button>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="story-card" data-title="成功の連続" data-idx="5">
+        <div class="card-inner">
+          <div class="card-count">5 / 6</div>
+          <div class="card-grid">
+            <div class="card-text">
+              <h3 class="card-title">成功の連続</h3>
+              <div class="card-scroll">
+                <p>
+最初に現れたのは、ほんの小さな変化だった。
+顔が少しシュッとした気がする、体が前より動きやすくなった気がする。
+その小さな変化が嬉しくて、トレーナーに相談しながら少しずつ習慣を整えていった。
+無理な制限はせず、好きだった揚げ物も完全にやめることなく続けられた。
+それでも気づけば、体重はマイナス15kg。
+着られなかった服が似合うようになり、周りからは「カッコよくなった！」と言われるようになった。
+気づけば鏡には健康的で、自信に満ちた理想の自分だった。
+                </p>
+              </div>
+            </div>
+            <div class="card-media"><img src="images/story-5.png" alt="成功のイメージ"></div>
+          </div>
+          <button class="edge-arrow prev" aria-label="前へ">◀</button>
+          <button class="edge-arrow next" aria-label="次へ">▶</button>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="story-card" data-title="体系化" data-idx="6">
+        <div class="card-inner">
+          <div class="card-count">6 / 6</div>
+          <div class="card-grid">
+            <div class="card-text">
+              <h3 class="card-title">体系化</h3>
+              <div class="card-scroll">
+                <p>
+そして、この経験を一人でも多くの人に届けたいと思い、
+「誰でも無理なく取り組める習慣化ダイエット法」として体系化しました。
+高校からの友人で、いつも「俺たちぽっちゃりだよな」と笑い合ってきた仲間にも伝えてみました。
+その結果、無理なく続けながら体が少しずつ変わっていき、
+「家族に痩せたね！って言われた」と、嬉しそうに報告してくれました。
+この時に、誰にでもできる仕組みなんだ確信しました。
+                </p>
+              </div>
+            </div>
+            <div class="card-media"><img src="images/story-6.png" alt="体系化のイメージ"></div>
+          </div>
+          <button class="edge-arrow prev" aria-label="前へ">◀</button>
+          <button class="edge-arrow next" aria-label="次へ">▶</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- 下部ナビ（ドット＋左右ボタン） -->
+    <div class="container">
+      <nav class="story-nav-v2" aria-label="ストーリーナビ">
+        <button id="storyPrev" class="story-btn" aria-label="前へ">←</button>
+        <ul id="storyDots" class="story-dots" role="tablist"></ul>
+        <button id="storyNext" class="story-btn" aria-label="次へ">→</button>
+      </nav>
+    </div>
+  </section>
+
+  <!-- なぜ僕がやるのか -->
+  <section id="why" class="section why" aria-label="なぜ僕がやるのか">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-title">
+          <h2>なぜ僕がやるのか</h2>
+          <span class="why-rule" aria-hidden="true"></span>
+        </div>
+        <div class="why-body">
+          <p>僕は意志の弱い人間です。何度も挫折しました。<br>
+          でも、そんな僕でも <strong>3ヶ月で−15kg</strong> を達成できた。<br>
+          だからこそ「忙しい社会人」「運動嫌い」「揚げ物がやめられない」人の気持ちが分かるんです。<br>
+          ただの知識じゃなく、失敗と成功の両方を経験した僕だから伝えられる。</p>
+          <p>最初のハードルを下げて一人でも多くの人に続けられる感覚を知ってほしい。<br>
+          その思いで、このノウハウを無料でお届けしています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Q&A -->
+  <section id="qa" class="section qa" aria-label="Q&A">
+    <div class="container">
+      <h2>Q &amp; A</h2>
+      <ul class="faq">
+        <li><strong>Q. テキストは無料ですか？</strong><br>A. 無料です。最初の一歩を体験してほしいから。</li>
+        <li><strong>Q. 運動が苦手ですが大丈夫？</strong><br>A. 1日5分から始める設計。ジム不要でもOK。</li>
+        <li><strong>Q. 食事制限は厳しい？</strong><br>A. 厳しい制限はありません。外食や揚げ物も工夫して継続可能。</li>
+        <li><strong>Q. 忙しい社会人でも続きますか？</strong><br>A. 習慣化の仕組みで、忙しくても続けられます。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section id="contact" class="section last-cta" aria-label="最後に">
+    <div class="container">
+      <h2>最後に</h2>
+      <p class="lead">もし今、変わりたい気持ちがあるなら——その熱が消える前に一歩。先着枠で無料公開中です。</p>
+      <div class="cta-row">
+        <a id="lineLast" class="btn-line btn-large" href="#" target="_blank" rel="noopener">LINEで無料登録</a>
+        <a id="lineLastTxt" class="txt-link" href="#" target="_blank" rel="noopener">LINE追加リンクを開く</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <small>© Kai 2025</small>
+      <a href="#home" class="to-top" aria-label="ページ上部へ">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
